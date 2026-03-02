@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coach Camille — Retrouve ta confiance, ta clarté, ton élan</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Ccircle cx='22' cy='22' r='22' fill='%23F5F0E8'/%3E%3Ccircle cx='22' cy='22' r='20' stroke='%238BA888' stroke-width='1.2' stroke-dasharray='3 2' fill='none'/%3E%3Cpath d='M22 22 C16 16, 10 18, 12 26 C14 32, 20 30, 22 22Z' fill='%238BA888' opacity='0.8'/%3E%3Cpath d='M22 22 C28 16, 34 18, 32 26 C30 32, 24 30, 22 22Z' fill='%23C8D9C6' opacity='0.9'/%3E%3Cpath d='M22 22 C18 14, 14 8, 22 8 C30 8, 26 14, 22 22Z' fill='%23E8C4C0' opacity='0.85'/%3E%3Ccircle cx='22' cy='22' r='3.5' fill='%236A8A67'/%3E%3C/svg%3E">
+    <meta name="description"
+        content="Coaching en développement personnel pour femmes. Programme de transformation, séances individuelles et ateliers en ligne. Réserve ton appel découverte gratuit.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ── META PIXEL (remplace XXXXXXXXXXXXXXXX par ton Pixel ID) ── -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            }; if (!f._fbq) f._fbq = n;
+            n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s)
+        }(window,
+            document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'XXXXXXXXXXXXXXXX');
+        fbq('track', 'PageView');
+    </script>
+    <!-- ── GA4 (remplace G-XXXXXXXXXX par ton ID GA4) ── -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    <header class="topbar" id="topbar">
+        <a href="#" class="logo">
+            <!-- LOGO SVG: cercle de transformation avec feuille stylisée -->
+            <svg class="logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Cercle extérieur subtil -->
+                <circle cx="22" cy="22" r="20" stroke="#8BA888" stroke-width="1.2" stroke-dasharray="3 2" />
+                <!-- Pétale gauche -->
+                <path d="M22 22 C16 16, 10 18, 12 26 C14 32, 20 30, 22 22Z" fill="#8BA888" opacity="0.7" />
+                <!-- Pétale droit -->
+                <path d="M22 22 C28 16, 34 18, 32 26 C30 32, 24 30, 22 22Z" fill="#C8D9C6" opacity="0.8" />
+                <!-- Pétale haut -->
+                <path d="M22 22 C18 14, 14 8, 22 8 C30 8, 26 14, 22 22Z" fill="#E8C4C0" opacity="0.75" />
+                <!-- Centre -->
+                <circle cx="22" cy="22" r="3.5" fill="#6A8A67" />
+            </svg>
+            <div class="logo-text">
+                <span class="logo-name">Coach Camille</span>
+                <span class="logo-tagline">Coaching · Transformation</span>
+            </div>
+        </a>
+        <a href="#" class="topbar-cta" onclick="openModal(event)">Appel gratuit →</a>
+    </header>
+
+
+    <!-- ── HERO ──────────────────────────────────────────── -->
+    <section style="background: var(--beige); margin-top: 79px;">
+        <div class="hero">
+            <div class="hero-content">
+                <div class="hero-badge reveal">Coaching féminin · Visio · France entière</div>
+
+                <h1 class="reveal reveal-delay-1">
+                    Tu mérites de te <em>reconnaître</em> dans le miroir.
+                </h1>
+
+                <p class="hero-sub reveal reveal-delay-2">
+                    Si tu te sens bloquée, perdue ou épuisée de douter de toi — tu n'es pas seule.
+                    Je t'accompagne à retrouver ta clarté, ta confiance et ton élan. Pas à pas, en douceur, avec
+                    méthode.
+                </p>
+
+                <div class="hero-ctas reveal reveal-delay-3">
+                    <a href="#" class="btn-primary" onclick="openModal(event)">
+                        🌿 Réserver mon appel gratuit
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal reveal-delay-2">
+                <div class="hero-img-wrap">
+                    <img src="coach_camille_hero.png" alt="Illustration Coach Camille — femme épanouie tenant une fleur"
+                        style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+                </div>
+
+                <!-- Floating cards -->
+                <div class="float-card left">
+                    <div class="float-icon sage">🌱</div>
+                    <div>
+                        <div>+200 femmes</div>
+                        <div class="float-label">accompagnées</div>
+                    </div>
+                </div>
+
+                <div class="float-card right">
+                    <div class="float-icon rose">💫</div>
+                    <div>
+                        <div>96% satisfaites</div>
+                        <div class="float-label">après le programme</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TRUST BAR (sous le hero) ──────────────────────── -->
+    <div
+        style="background:var(--text);padding:14px 32px;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;">
+        <span
+            style="font-size:10px;font-weight:500;color:rgba(253,250,246,0.4);letter-spacing:0.1em;text-transform:uppercase;">Certifications</span>
+
+        <div style="width:1px;height:16px;background:rgba(255,255,255,0.08);"></div>
+
+        <div style="display:flex;align-items:center;gap:8px;">
+            <div
+                style="width:28px;height:28px;border-radius:50%;border:1.5px solid #8BA888;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:#8BA888;letter-spacing:0.05em;">
+                ICF</div>
+            <span style="font-size:12px;color:rgba(253,250,246,0.62);font-weight:400;">Coach Certifiée ICF</span>
+        </div>
+
+        <div style="width:1px;height:16px;background:rgba(255,255,255,0.08);"></div>
+
+        <div style="display:flex;align-items:center;gap:8px;">
+            <div
+                style="width:28px;height:28px;border-radius:6px;border:1.5px solid #C8D9C6;display:flex;align-items:center;justify-content:center;font-size:7px;font-weight:700;color:#C8D9C6;letter-spacing:0.03em;">
+                RNCP</div>
+            <span style="font-size:12px;color:rgba(253,250,246,0.62);font-weight:400;">Titre RNCP Niveau 6</span>
+        </div>
+
+        <div style="width:1px;height:16px;background:rgba(255,255,255,0.08);"></div>
+
+        <div style="display:flex;align-items:center;gap:8px;">
+            <div style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;">
+                <svg width="20" height="20" viewBox="0 0 22 22" fill="none">
+                    <path d="M11 2L13.5 8.5H20L14.5 12.5L16.5 19L11 15L5.5 19L7.5 12.5L2 8.5H8.5Z" stroke="#E8C4C0"
+                        stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+            </div>
+            <span style="font-size:12px;color:rgba(253,250,246,0.62);font-weight:400;">Praticienne PNL Certifiée</span>
+        </div>
+
+        <div style="width:1px;height:16px;background:rgba(255,255,255,0.08);"></div>
+
+        <div style="display:flex;align-items:center;gap:8px;">
+            <span style="font-size:22px;font-weight:700;color:var(--sage-light);line-height:1;">5+</span>
+            <span style="font-size:12px;color:rgba(253,250,246,0.62);font-weight:400;">ans d'expérience</span>
+        </div>
+    </div>
+    <!-- ── ABOUT ───────────────────────────────────────────── -->
+    <div class="divider"></div>
+    <section class="section">
+        <div class="about-grid">
+            <div class="about-img-wrap reveal">
+                <div class="about-img-frame">
+                    <img src="coach_camille_about.png" alt="Portrait de Camille dans son cabinet"
+                        style="width:100%;height:100%;object-fit:cover;object-position:center;">
+                </div>
+                <div class="about-blob"></div>
+            </div>
+
+            <div class="reveal reveal-delay-1">
+                <p class="section-label">À propos</p>
+                <h2 class="section-title">Je suis Camille — et je suis <em>passée par là aussi</em></h2>
+                <p style="color:var(--text-light); font-size:16px; line-height:1.8; margin:20px 0;">
+                    Il y a quelques années, j'étais exactement là où tu es peut-être maintenant : brillante aux yeux des
+                    autres, mais éteinte à l'intérieur. J'ai appris — parfois douloureusement — que la confiance ne
+                    vient pas du dehors. Elle se construit, de l'intérieur.
+                </p>
+                <p style="color:var(--text-light); font-size:16px; line-height:1.8; margin-bottom:28px;">
+                    Aujourd'hui, coach certifiée avec plus de 5 ans d'expérience, j'ai la profonde conviction que chaque
+                    femme porte en elle tout ce dont elle a besoin. Mon rôle ? T'aider à l'entendre.
+                </p>
+
+                <div class="about-values">
+                    <div class="value-pill"><span class="value-emoji">🤍</span> Bienveillance</div>
+                    <div class="value-pill"><span class="value-emoji">🌱</span> Progression douce</div>
+                    <div class="value-pill"><span class="value-emoji">🎯</span> Résultats concrets</div>
+                    <div class="value-pill"><span class="value-emoji">🔒</span> Confidentialité totale</div>
+                </div>
+
+                <div class="about-certif">
+                    <span style="font-size:24px;">🎓</span>
+                    <span>Coach certifiée · Formation en PNL, thérapie narrative & approche systémique</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem">
+        <div class="problem-inner">
+            <div>
+                <p class="section-label reveal">Tu te reconnais ?</p>
+                <h2 class="section-title reveal reveal-delay-1">
+                    Cette voix intérieure qui dit <em>"tu n'es pas assez"</em>
+                </h2>
+                <p class="section-sub reveal reveal-delay-2">
+                    Ces moments où tu voudrais avancer, mais quelque chose t'en empêche.
+                    Pas par manque de volonté. Mais parce que personne ne t'a appris comment.
+                </p>
+
+                <div class="pain-list">
+                    <div class="pain-item reveal reveal-delay-1">
+                        <div class="pain-dot"></div>
+                        <p class="pain-text"><strong>Tu t'oublies constamment</strong> — les autres d'abord, toi jamais.
+                            Et au fond, tu sais que ça ne peut plus durer.</p>
+                    </div>
+                    <div class="pain-item reveal reveal-delay-2">
+                        <div class="pain-dot"></div>
+                        <p class="pain-text"><strong>Tu doutes de tout, surtout de toi.</strong> Une opportunité se
+                            présente ? Ton cerveau liste déjà toutes les raisons d'échouer.</p>
+                    </div>
+                    <div class="pain-item reveal reveal-delay-3">
+                        <div class="pain-dot"></div>
+                        <p class="pain-text"><strong>Une rupture, une reconversion, une perte de sens</strong> — et tu
+                            ne te reconnais plus. Où es-tu passée ?</p>
+                    </div>
+                    <div class="pain-item reveal reveal-delay-4">
+                        <div class="pain-dot"></div>
+                        <p class="pain-text"><strong>Tu veux changer</strong> — tu l'essaies seule depuis des mois, des
+                            années. Mais sans résultat durable.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="problem-quote reveal reveal-delay-2">
+                <p>"J'avais tout pour être heureuse selon les autres. Mais au fond de moi, je me sentais vide, perdue,
+                    comme une étrangère dans ma propre vie."</p>
+                <cite>— Feeling partagé par 9 femmes sur 10 qui me contactent</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SOLUTION ────────────────────────────────────────── -->
+    <section class="section">
+        <p class="section-label reveal">La méthode Camille</p>
+        <h2 class="section-title reveal reveal-delay-1">Un accompagnement humain, <em>structuré et bienveillant</em>
+        </h2>
+        <p class="section-sub reveal reveal-delay-2">
+            Pas de solution miracle. Pas de discours vide. Une méthode progressive qui s'adapte à toi — et qui tient
+            compte de toute ta complexité.
+        </p>
+
+        <div class="solution-grid">
+            <div class="method-steps">
+                <div class="step reveal">
+                    <div class="step-num">1</div>
+                    <div class="step-content">
+                        <h4>Comprendre tes vraies racines</h4>
+                        <p>On ne traite pas les symptômes. On explore ensemble d'où viennent tes blocages — pour les
+                            déraciner durablement.</p>
+                    </div>
+                </div>
+                <div class="step reveal reveal-delay-1">
+                    <div class="step-num">2</div>
+                    <div class="step-content">
+                        <h4>Reprogrammer tes croyances</h4>
+                        <p>Ces histoires que tu te racontes depuis l'enfance ? On les réécrit. Ensemble. Avec douceur et
+                            précision.</p>
+                    </div>
+                </div>
+                <div class="step reveal reveal-delay-2">
+                    <div class="step-num">3</div>
+                    <div class="step-content">
+                        <h4>Construire des actions concrètes</h4>
+                        <p>La clarté sans action reste un rêve. Je t'aide à créer des plans réalistes, adaptés à ta vie,
+                            à ton rythme.</p>
+                    </div>
+                </div>
+                <div class="step reveal reveal-delay-3">
+                    <div class="step-num">4</div>
+                    <div class="step-content">
+                        <h4>Ancrer ta nouvelle version</h4>
+                        <p>La transformation se maintient. Avec les bons outils, tu becomes autonome — plus besoin de
+                            validation extérieure.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="solution-visual reveal reveal-delay-1">
+                <div class="solution-stat">
+                    <div class="stat-num">8</div>
+                    <div class="stat-label">semaines pour une transformation profonde et durable</div>
+                </div>
+                <div class="divider" style="margin: 28px 0; background: rgba(61,48,40,0.1);"></div>
+                <div class="solution-stat">
+                    <div class="stat-num">200+</div>
+                    <div class="stat-label">femmes accompagnées vers leur meilleure version</div>
+                </div>
+                <div class="divider" style="margin: 28px 0; background: rgba(61,48,40,0.1);"></div>
+                <div class="solution-stat">
+                    <div class="stat-num">100%</div>
+                    <div class="stat-label">en visio — où que tu sois en France</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SERVICES ────────────────────────────────────────── -->
+    <div class="services-bg">
+        <section class="section">
+            <p class="section-label reveal">Mes offres</p>
+            <h2 class="section-title reveal reveal-delay-1">Choisis le format <em>qui te ressemble</em></h2>
+            <p class="section-sub reveal reveal-delay-2">Que tu aies besoin d'un premier pas ou d'un accompagnement
+                profond — il y a une place pour toi.</p>
+
+            <div class="services-grid">
+
+                <!-- Séance individuelle -->
+                <div class="service-card reveal">
+                    <div class="service-icon sage-bg">🌿</div>
+                    <h3 class="service-title">Séance individuelle</h3>
+                    <p class="service-desc">Une heure pour toi, rien que toi. On clarifie, on déblaie, on crée un plan
+                        concret.</p>
+                    <ul class="service-benefits">
+                        <li class="service-benefit">Clarification de ce qui te bloque vraiment</li>
+                        <li class="service-benefit">Objectif défini + plan d'action personnalisé</li>
+                        <li class="service-benefit">Résultats dès la première séance</li>
+                        <li class="service-benefit">En visio, depuis chez toi</li>
+                    </ul>
+                    <a href="#" class="service-cta" onclick="openModal(event)">Réserver une séance →</a>
+                </div>
+
+                <!-- Programme 8 semaines (featured) -->
+                <div class="service-card featured reveal reveal-delay-1">
+                    <div class="featured-badge">⭐ Recommandé</div>
+                    <div class="service-icon"
+                        style="background:rgba(232,196,192,0.2); font-size:26px; width:56px; height:56px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-bottom:24px;">
+                        🦋</div>
+                    <h3 class="service-title">Programme Transformation</h3>
+                    <p class="service-desc" style="color:rgba(255,255,255,0.65);">8 semaines pour te reconstruire de
+                        l'intérieur. La méthode complète, pas à pas, avec moi.</p>
+                    <ul class="service-benefits">
+                        <li class="service-benefit">Reprogrammation des croyances limitantes</li>
+                        <li class="service-benefit">Travail profond sur l'estime de soi</li>
+                        <li class="service-benefit">Gestion émotionnelle au quotidien</li>
+                        <li class="service-benefit">Passage à l'action structuré & accompagné</li>
+                    </ul>
+                    <a href="#" class="service-cta" onclick="openModal(event)" style="color:var(--rose);">Découvrir le
+                        programme →</a>
+                </div>
+
+                <!-- Atelier collectif -->
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon rose-bg">🌸</div>
+                    <h3 class="service-title">Atelier collectif</h3>
+                    <p class="service-desc">Un espace de partage et de croissance, une fois par mois. Ensemble, on va
+                        plus loin.</p>
+                    <ul class="service-benefits">
+                        <li class="service-benefit">Confiance en soi & affirmation personnelle</li>
+                        <li class="service-benefit">Relations saines et limites émotionnelles</li>
+                        <li class="service-benefit">Communauté de femmes bienveillantes</li>
+                        <li class="service-benefit">Accessible depuis partout en France</li>
+                    </ul>
+                    <a href="#" class="service-cta" onclick="openModal(event)">S'inscrire au prochain atelier →</a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- ── LEAD MAGNET ─────────────────────────────────────── -->
+    <!-- <section id="quiz" class="section-full" style="padding: 60px 32px;">
+        <div class="lead-magnet reveal"
+            style="background: linear-gradient(135deg, #E6F0E4 0%, #FAFAF5 50%, #FDF4F0 100%); border-radius: 20px; padding: 60px; display: flex; align-items: center; justify-content: space-between; gap: 40px; box-shadow: 0 8px 40px rgba(61,48,40,0.08); position: relative; overflow: hidden;">
+            <div class="lead-magnet-content" style="flex: 1; max-width: 760px; position: relative; z-index: 2;">
+                <p class="section-label"
+                    style="font-size:11px; font-weight:600; color:#5C735B; letter-spacing:0.15em; text-transform:uppercase; margin-bottom:12px;">
+                    Test gratuit · 5 minutes</p>
+                <h3 style="font-size: 38px; font-weight: 400; color: #3D3028; margin-bottom: 16px;">Découvre ce qui te
+                    freine <em style="font-style:italic; color:#5C735B;">vraiment</em></h3>
+                <p style="font-size: 15px; color: #7A6B60; margin-bottom: 32px; line-height: 1.6;">Croyances limitantes,
+                    blessures émotionnelles, patterns inconscients — ce questionnaire gratuit te donne un premier
+                    éclairage immédiat.</p>
+                <div class="lead-form"
+                    style="display: flex; gap: 12px; align-items: stretch; max-width: 600px; margin-bottom: 12px;">
+                    <input type="email" placeholder="Ton adresse email"
+                        style="flex: 1; border: none; border-radius: 50px; padding: 18px 24px; font-family: 'Poppins', sans-serif; font-size: 14px; background: white; color: #3D3028; outline: none; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                    <button type="button"
+                        style="background: #6A8A67; color: white; border: none; border-radius: 50px; padding: 0 32px; font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: background 0.25s, transform 0.2s; white-space: nowrap; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(106,138,103,0.3);">Recevoir
+                        le questionnaire &rarr;</button>
+                </div>
+                <p style="font-size: 13px; color: #7A6B60; font-weight: 400; margin-left: 4px;">✓ 100% gratuit · Sans
+                    spam · Désabonnement en 1 clic</p>
+            </div>
+            <div class="lead-magnet-icon"
+                style="font-size: 90px; position: relative; z-index: 2; flex-shrink: 0; opacity: 0.9; margin-right: 20px;">
+                📋</div>
+        </div>
+    </section> -->
+
+    <!-- ── TESTIMONIALS ────────────────────────────────────── -->
+    <div class="divider"></div>
+    <section class="section">
+        <p class="section-label reveal">Témoignages</p>
+        <h2 class="section-title reveal reveal-delay-1">Elles ont <em>osé le premier pas.</em> Et tout a changé.</h2>
+
+        <div class="testimonials-grid">
+
+            <div class="testimonial reveal">
+                <div class="transformation-tag">Reconversion</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Avant de travailler avec Camille, j'avais peur de tout : peur d'échouer,
+                    peur de décevoir, peur d'être moi-même. Aujourd'hui j'ai lancé mon activité et je me lève chaque
+                    matin avec le sourire."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar"
+                        style="background:var(--sage-light);font-size:18px;font-weight:700;color:var(--sage-dark);display:flex;align-items:center;justify-content:center;">
+                        C</div>
+                    <div>
+                        <div class="author-name">Camille R., 34 ans</div>
+                        <div class="author-context">Lyon · Programme 8 semaines</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial reveal reveal-delay-1">
+                <div class="transformation-tag">Confiance en soi</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Je suis venue après ma séparation, complètement perdue. Camille n'a pas eu
+                    de réponses toutes faites. Elle m'a aidée à trouver les miennes. C'est ça, la vraie différence."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar"
+                        style="background:var(--rose-light);font-size:18px;font-weight:700;color:var(--rose-dark);display:flex;align-items:center;justify-content:center;">
+                        I</div>
+                    <div>
+                        <div class="author-name">Inès M., 41 ans</div>
+                        <div class="author-context">Paris · Séances individuelles</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial reveal reveal-delay-2">
+                <div class="transformation-tag">Émotions</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"J'avais essayé la thérapie, les livres, les podcasts. Rien ne collait
+                    vraiment. Avec la méthode de Camille j'ai compris pourquoi je me sabotais — et comment arrêter."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar"
+                        style="background:var(--beige-mid);font-size:18px;font-weight:700;color:var(--brown);display:flex;align-items:center;justify-content:center;">
+                        L</div>
+                    <div>
+                        <div class="author-name">Léa D., 29 ans</div>
+                        <div class="author-context">Bordeaux · Atelier collectif</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Note photo -->
+        <p style="text-align:center;font-size:12px;color:var(--text-light);margin-top:32px;font-weight:300;">
+            📸 Photos et prénoms modifiés pour respecter la confidentialité · Témoignages authentiques
+        </p>
+    </section>
+
+    <!-- ── FAQ ─────────────────────────────────────────────── -->
+    <div class="faq-bg">
+        <section class="section-full" style="padding:100px 32px;">
+            <div class="faq-inner">
+                <p class="section-label reveal" style="text-align:center;">FAQ</p>
+                <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">Tes questions, <em>mes
+                        réponses</em></h2>
+
+                <div class="faq-list">
+
+                    <div class="faq-item reveal">
+                        <div class="faq-q">
+                            Est-ce que le coaching fonctionne vraiment ?
+                            <span class="faq-arrow">▾</span>
+                        </div>
+                        <div class="faq-a">
+                            Le coaching n'est pas magique — mais il est puissant. 96% de mes clientes observent des
+                            changements significatifs après le programme complet. La condition ? Vouloir vraiment
+                            changer, et être prête à faire le travail. Moi, je suis là pour t'y accompagner à chaque
+                            étape.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal reveal-delay-1">
+                        <div class="faq-q">
+                            Est-ce que c'est fait pour moi ?
+                            <span class="faq-arrow">▾</span>
+                        </div>
+                        <div class="faq-a">
+                            Si tu es une femme entre 25 et 45 ans qui se sent bloquée, épuisée de douter, en période de
+                            transition ou simplement en quête de plus — oui, tu es exactement à ta place ici. L'appel
+                            découverte de 30 minutes (gratuit) nous permettra de vérifier ensemble si c'est le bon
+                            moment et la bonne approche pour toi.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal reveal-delay-2">
+                        <div class="faq-q">
+                            Combien de temps avant de voir des résultats ?
+                            <span class="faq-arrow">▾</span>
+                        </div>
+                        <div class="faq-a">
+                            Les premières prises de conscience arrivent souvent dès la première séance. Des changements
+                            comportementaux concrets commencent à se manifester entre la 2e et la 4e semaine. Une
+                            transformation profonde et durable se construit sur 8 semaines. La vitesse dépend de toi —
+                            mais tu ne seras jamais seule dans ce chemin.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal reveal-delay-3">
+                        <div class="faq-q">
+                            Quelle est la différence avec une thérapie ?
+                            <span class="faq-arrow">▾</span>
+                        </div>
+                        <div class="faq-a">
+                            La thérapie explore et guérit le passé. Le coaching est tourné vers l'avenir et l'action. On
+                            travaille à partir de là où tu es aujourd'hui, pour t'amener là où tu veux aller. Les deux
+                            sont complémentaires — et je peux travailler en parallèle avec ton thérapeute si tu en as
+                            un.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal reveal-delay-4">
+                        <div class="faq-q">
+                            Comment se déroule l'appel découverte ?
+                            <span class="faq-arrow">▾</span>
+                        </div>
+                        <div class="faq-a">
+                            C'est un échange de 30 minutes en visio, complètement gratuit et sans pression. On parle de
+                            toi, de là où tu en es, de ce que tu veux changer. À la fin, je te dis honnêtement si je
+                            pense pouvoir t'aider — et si oui, comment. Tu n'as aucune obligation de suite.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ── FINAL CTA ───────────────────────────────────────── -->
+    <section style="background:var(--beige);padding:100px 32px 0;overflow:hidden;">
+        <div style="max-width:1100px;margin:0 auto;">
+
+            <div class="reveal"
+                style="background:var(--text);border-radius:40px;padding:70px 60px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center;">
+
+                <!-- Glows de fond -->
+                <div
+                    style="position:absolute;top:-80px;right:200px;width:320px;height:320px;background:radial-gradient(circle,rgba(139,168,136,0.18) 0%,transparent 70%);pointer-events:none;">
+                </div>
+                <div
+                    style="position:absolute;bottom:-60px;left:60px;width:200px;height:200px;background:radial-gradient(circle,rgba(232,196,192,0.12) 0%,transparent 70%);pointer-events:none;">
+                </div>
+
+                <!-- Logo pétale décoratif géant -->
+                <svg style="position:absolute;right:30px;top:50%;transform:translateY(-50%);opacity:0.05;pointer-events:none;"
+                    width="300" height="300" viewBox="0 0 44 44">
+                    <path d="M22 22 C16 16, 10 18, 12 26 C14 32, 20 30, 22 22Z" fill="white" />
+                    <path d="M22 22 C28 16, 34 18, 32 26 C30 32, 24 30, 22 22Z" fill="white" />
+                    <path d="M22 22 C18 14, 14 8, 22 8 C30 8, 26 14, 22 22Z" fill="white" />
+                    <circle cx="22" cy="22" r="3.5" fill="white" />
+                </svg>
+
+                <!-- GAUCHE : Texte -->
+                <div style="position:relative;z-index:1;">
+                    <div
+                        style="display:inline-flex;align-items:center;gap:8px;background:rgba(139,168,136,0.15);border:1px solid rgba(139,168,136,0.22);border-radius:50px;padding:6px 16px;margin-bottom:24px;">
+                        <span
+                            style="width:6px;height:6px;background:var(--sage);border-radius:50%;display:inline-block;animation:pulse 2s infinite;"></span>
+                        <span
+                            style="font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--sage-light);">Disponible
+                            cette semaine</span>
+                    </div>
+
+                    <h2
+                        style="font-family:'Poppins',sans-serif;font-size:clamp(32px,3.8vw,52px);font-weight:600;color:var(--white);line-height:1.18;margin-bottom:16px;">
+                        Une conversation peut<br>changer <em style="font-style:italic;color:var(--rose);">toute ta
+                            trajectoire.</em>
+                    </h2>
+
+                    <p
+                        style="font-size:15px;font-weight:300;color:rgba(253,250,246,0.52);line-height:1.85;max-width:400px;margin-bottom:36px;">
+                        30 minutes offertes. On parle de toi, de ce qui te bloque, de ce que tu veux vraiment. Sans
+                        pression, sans obligation.
+                    </p>
+
+                    <!-- Mini stats -->
+                    <div style="display:flex;gap:28px;flex-wrap:wrap;align-items:center;">
+                        <div>
+                            <div
+                                style="font-family:'Poppins',sans-serif;font-size:34px;font-weight:600;color:var(--white);line-height:1;">
+                                200+</div>
+                            <div style="font-size:11px;font-weight:300;color:rgba(253,250,246,0.38);margin-top:2px;">
+                                femmes accompagnées</div>
+                        </div>
+                        <div style="width:1px;height:40px;background:rgba(255,255,255,0.08);"></div>
+                        <div>
+                            <div
+                                style="font-family:'Poppins',sans-serif;font-size:34px;font-weight:600;color:var(--white);line-height:1;">
+                                96%</div>
+                            <div style="font-size:11px;font-weight:300;color:rgba(253,250,246,0.38);margin-top:2px;">
+                                satisfaction</div>
+                        </div>
+                        <div style="width:1px;height:40px;background:rgba(255,255,255,0.08);"></div>
+                        <div>
+                            <div
+                                style="font-family:'Poppins',sans-serif;font-size:34px;font-weight:600;color:var(--white);line-height:1;">
+                                5 ans</div>
+                            <div style="font-size:11px;font-weight:300;color:rgba(253,250,246,0.38);margin-top:2px;">
+                                d'expérience</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DROITE : Bouton circulaire animé -->
+                <div
+                    style="position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:18px;min-width:210px;">
+                    <div style="position:relative;display:flex;align-items:center;justify-content:center;">
+                        <!-- Cercles tournants -->
+                        <svg style="position:absolute;animation:spin 20s linear infinite;opacity:0.22;" width="200"
+                            height="200" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="94" fill="none" stroke="#8BA888" stroke-width="1.2"
+                                stroke-dasharray="6 9" />
+                        </svg>
+                        <svg style="position:absolute;animation:spin 14s linear infinite reverse;opacity:0.14;"
+                            width="170" height="170" viewBox="0 0 170 170">
+                            <circle cx="85" cy="85" r="79" fill="none" stroke="#E8C4C0" stroke-width="1"
+                                stroke-dasharray="3 7" />
+                        </svg>
+
+                        <!-- Bouton cercle -->
+                        <a href="#" onclick="openModal(event)"
+                            style="width:148px;height:148px;border-radius:50%;background:var(--white);display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;gap:5px;box-shadow:0 20px 60px rgba(0,0,0,0.28);position:relative;z-index:1;transition:transform 0.35s cubic-bezier(.22,1,.36,1),box-shadow 0.35s;"
+                            onmouseover="this.style.transform='scale(1.07)';this.style.boxShadow='0 28px 80px rgba(0,0,0,0.38)'"
+                            onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 20px 60px rgba(0,0,0,0.28)'">
+                            <span style="font-size:28px;line-height:1;">🌿</span>
+                            <span
+                                style="font-family:'Poppins',sans-serif;font-size:11.5px;font-weight:600;color:var(--text);text-align:center;line-height:1.4;padding:0 14px;">Réserver<br>mon
+                                appel</span>
+                            <span style="font-size:10px;font-weight:300;color:var(--text-light);">gratuit →</span>
+                        </a>
+                    </div>
+
+                    <p
+                        style="font-size:11px;font-weight:300;color:rgba(253,250,246,0.3);text-align:center;letter-spacing:0.05em;">
+                        30 min · Visio · France entière</p>
+
+                    <a href="#quiz"
+                        style="display:flex;align-items:center;gap:5px;color:rgba(253,250,246,0.4);text-decoration:none;font-size:12px;font-weight:300;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:2px;transition:color 0.2s;"
+                        onmouseover="this.style.color='rgba(253,250,246,0.75)'"
+                        onmouseout="this.style.color='rgba(253,250,246,0.4)'">✨ Faire le test d'abord</a>
+                </div>
+
+            </div>
+
+            <div style="height:80px;"></div>
+        </div>
+    </section>
+
+
+    <!-- ── FOOTER ──────────────────────────────────────────── -->
+    <footer style="background:var(--text);font-family:'Poppins',sans-serif;">
+
+        <div
+            style="max-width:900px;margin:0 auto;padding:56px 32px 40px;display:flex;flex-direction:column;align-items:center;gap:36px;text-align:center;">
+
+            <!-- Logo centré -->
+            <div style="display:flex;align-items:center;gap:12px;">
+                <svg width="40" height="40" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="22" cy="22" r="20" stroke="#8BA888" stroke-width="1.2" stroke-dasharray="3 2" />
+                    <path d="M22 22 C16 16, 10 18, 12 26 C14 32, 20 30, 22 22Z" fill="#8BA888" opacity="0.7" />
+                    <path d="M22 22 C28 16, 34 18, 32 26 C30 32, 24 30, 22 22Z" fill="#C8D9C6" opacity="0.8" />
+                    <path d="M22 22 C18 14, 14 8, 22 8 C30 8, 26 14, 22 22Z" fill="#E8C4C0" opacity="0.75" />
+                    <circle cx="22" cy="22" r="3.5" fill="#6A8A67" />
+                </svg>
+                <div style="text-align:left;">
+                    <div
+                        style="font-family:'Poppins',sans-serif;font-size:20px;font-weight:600;color:var(--white);letter-spacing:0.04em;">
+                        Coach Camille</div>
+                    <div
+                        style="font-size:9px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--sage);margin-top:2px;">
+                        Coaching · Transformation</div>
+                </div>
+            </div>
+
+            <!-- Séparateur fin -->
+            <div style="width:40px;height:1px;background:rgba(255,255,255,0.12);"></div>
+
+            <!-- Contacts -->
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px 40px;">
+
+                <a href="mailto:contact@coachcamille.fr"
+                    style="display:flex;align-items:center;gap:10px;color:rgba(253,250,246,0.6);text-decoration:none;font-size:14px;font-weight:300;transition:color 0.2s;"
+                    onmouseover="this.style.color='var(--sage-light)'"
+                    onmouseout="this.style.color='rgba(253,250,246,0.6)'">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" style="opacity:0.6;flex-shrink:0;">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                    contact@coachcamille.fr
+                </a>
+
+                <a href="tel:+33612345678"
+                    style="display:flex;align-items:center;gap:10px;color:rgba(253,250,246,0.6);text-decoration:none;font-size:14px;font-weight:300;transition:color 0.2s;"
+                    onmouseover="this.style.color='var(--sage-light)'"
+                    onmouseout="this.style.color='rgba(253,250,246,0.6)'">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" style="opacity:0.6;flex-shrink:0;">
+                        <path
+                            d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                    </svg>
+                    +33 6 12 34 56 78
+                </a>
+
+                <div
+                    style="display:flex;align-items:center;gap:10px;color:rgba(253,250,246,0.4);font-size:14px;font-weight:300;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" style="opacity:0.5;flex-shrink:0;">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    En visio · France entière
+                </div>
+
+            </div>
+
+            <!-- Séparateur fin -->
+            <div style="width:40px;height:1px;background:rgba(255,255,255,0.12);"></div>
+
+            <!-- Réseaux sociaux -->
+            <div style="display:flex;gap:12px;align-items:center;">
+
+                <!-- Instagram -->
+                <a href="#" title="Instagram"
+                    style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;color:rgba(253,250,246,0.55);text-decoration:none;transition:all 0.25s;background:rgba(255,255,255,0.04);"
+                    onmouseover="this.style.background='rgba(232,196,192,0.15)';this.style.borderColor='var(--rose)';this.style.color='var(--rose)'"
+                    onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(255,255,255,0.1)';this.style.color='rgba(253,250,246,0.55)'">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <circle cx="12" cy="12" r="4.5" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                    </svg>
+                </a>
+
+                <!-- Facebook -->
+                <a href="#" title="Facebook"
+                    style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;color:rgba(253,250,246,0.55);text-decoration:none;transition:all 0.25s;background:rgba(255,255,255,0.04);"
+                    onmouseover="this.style.background='rgba(139,168,136,0.15)';this.style.borderColor='var(--sage)';this.style.color='var(--sage-light)'"
+                    onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(255,255,255,0.1)';this.style.color='rgba(253,250,246,0.55)'">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                    </svg>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="#" title="LinkedIn"
+                    style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;color:rgba(253,250,246,0.55);text-decoration:none;transition:all 0.25s;background:rgba(255,255,255,0.04);"
+                    onmouseover="this.style.background='rgba(139,168,136,0.15)';this.style.borderColor='var(--sage)';this.style.color='var(--sage-light)'"
+                    onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(255,255,255,0.1)';this.style.color='rgba(253,250,246,0.55)'">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+                        <rect x="2" y="9" width="4" height="12" />
+                        <circle cx="4" cy="4" r="2" />
+                    </svg>
+                </a>
+
+                <!-- YouTube -->
+                <a href="#" title="YouTube"
+                    style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;color:rgba(253,250,246,0.55);text-decoration:none;transition:all 0.25s;background:rgba(255,255,255,0.04);"
+                    onmouseover="this.style.background='rgba(232,196,192,0.15)';this.style.borderColor='var(--rose)';this.style.color='var(--rose)'"
+                    onmouseout="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(255,255,255,0.1)';this.style.color='rgba(253,250,246,0.55)'">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+                        <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="none" fill="currentColor" />
+                    </svg>
+                </a>
+
+            </div>
+
+            <!-- Copyright -->
+            <p style="font-size:12px;font-weight:300;color:rgba(253,250,246,0.25);margin-top:4px;">
+                © 2026 Coach Camille · <a href="#" style="color:inherit;text-decoration:none;"
+                    onmouseover="this.style.color='rgba(253,250,246,0.5)'"
+                    onmouseout="this.style.color='inherit'">Mentions légales</a> · <a href="#"
+                    style="color:inherit;text-decoration:none;" onmouseover="this.style.color='rgba(253,250,246,0.5)'"
+                    onmouseout="this.style.color='inherit'">Confidentialité</a>
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- ── MODAL BOOKING ──────────────────────────────────── -->
+    <!-- Script Calendly widget — à charger une seule fois -->
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+    <div class="modal-overlay" id="modal" onclick="closeModalOutside(event)">
+        <div class="modal">
+
+            <!-- Bouton fermer -->
+            <button class="modal-close" onclick="closeModal()" title="Fermer">✕</button>
+
+            <!-- En-tête de la modale -->
+            <div
+                style="padding:28px 32px 0;display:flex;align-items:center;gap:14px;border-bottom:1px solid rgba(61,48,40,0.07);padding-bottom:20px;">
+                <svg width="36" height="36" viewBox="0 0 44 44" fill="none">
+                    <circle cx="22" cy="22" r="20" stroke="#8BA888" stroke-width="1.2" stroke-dasharray="3 2" />
+                    <path d="M22 22 C16 16, 10 18, 12 26 C14 32, 20 30, 22 22Z" fill="#8BA888" opacity="0.7" />
+                    <path d="M22 22 C28 16, 34 18, 32 26 C30 32, 24 30, 22 22Z" fill="#C8D9C6" opacity="0.8" />
+                    <path d="M22 22 C18 14, 14 8, 22 8 C30 8, 26 14, 22 22Z" fill="#E8C4C0" opacity="0.75" />
+                    <circle cx="22" cy="22" r="3.5" fill="#6A8A67" />
+                </svg>
+                <div>
+                    <h3
+                        style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:600;color:var(--text);line-height:1.2;">
+                        Réserve ton appel <em style="font-style:italic;color:var(--sage-dark);">découverte</em></h3>
+                    <p style="font-size:12px;color:var(--text-light);font-weight:300;margin-top:3px;">30 min offertes ·
+                        Sans engagement · 100% confidentiel</p>
+                </div>
+            </div>
+
+            <!-- Loader pendant le chargement Calendly -->
+            <div id="calendly-loader"
+                style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:50px 32px;gap:16px;">
+                <div
+                    style="width:40px;height:40px;border:2px solid var(--sage-light);border-top-color:var(--sage-dark);border-radius:50%;animation:spin 0.8s linear infinite;">
+                </div>
+                <p style="font-size:13px;color:var(--text-light);font-weight:300;">Chargement du calendrier…</p>
+            </div>
+
+            <!-- Widget Calendly embed -->
+            <!-- ⚠️ Remplace l'URL ci-dessous par ton lien Calendly personnel -->
+            <div id="calendly-embed" class="calendly-inline-widget"
+                data-url="https://calendly.com/coachcamille/appel-decouverte?hide_gdpr_banner=1&primary_color=6A8A67&background_color=fdfaf6&text_color=3d3028"
+                style="min-width:100%;height:630px;display:none;"></div>
+
+            <!-- Badge réassurance bas -->
+            <div
+                style="padding:14px 24px;background:var(--beige);border-top:1px solid rgba(61,48,40,0.07);display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;">
+                <span
+                    style="font-size:11px;color:var(--text-light);display:flex;align-items:center;gap:5px;font-weight:300;">🔒
+                    Données confidentielles</span>
+                <span
+                    style="font-size:11px;color:var(--text-light);display:flex;align-items:center;gap:5px;font-weight:300;">📅
+                    Confirmation par email</span>
+                <span
+                    style="font-size:11px;color:var(--text-light);display:flex;align-items:center;gap:5px;font-weight:300;">✓
+                    Annulation libre</span>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ── WHATSAPP FLOTTANT ───────────────────────────────── -->
+    <a href="https://wa.me/33612345678?text=Bonjour%20Camille%2C%20j%27ai%20vu%20votre%20site%20et%20j%27aimerais%20en%20savoir%20plus%20sur%20votre%20accompagnement."
+        target="_blank" id="whatsapp-btn" title="Discuter sur WhatsApp" style="
+     position:fixed;
+     bottom:28px;
+     right:28px;
+     width:58px;
+     height:58px;
+     background:#25D366;
+     border-radius:50%;
+     display:flex;
+     align-items:center;
+     justify-content:center;
+     box-shadow:0 8px 32px rgba(37,211,102,0.4);
+     z-index:900;
+     text-decoration:none;
+     transition:transform 0.3s,box-shadow 0.3s;
+     animation:waBounce 2s ease-in-out 3s 3;
+   " onmouseover="this.style.transform='scale(1.12)';this.style.boxShadow='0 12px 40px rgba(37,211,102,0.55)'"
+        onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 8px 32px rgba(37,211,102,0.4)'">
+        <!-- WhatsApp SVG icon -->
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M16 3C9.373 3 4 8.373 4 15c0 2.385.667 4.61 1.82 6.5L4 29l7.75-1.79A11.94 11.94 0 0016 28c6.627 0 12-5.373 12-12S22.627 3 16 3z"
+                fill="white" />
+            <path
+                d="M21.5 18.5c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"
+                fill="#25D366" />
+        </svg>
+
+        <!-- Bulle tooltip -->
+        <div style="
+    position:absolute;
+    right:68px;
+    background:var(--text);
+    color:white;
+    font-family:'Poppins',sans-serif;
+    font-size:12px;
+    font-weight:500;
+    padding:8px 14px;
+    border-radius:20px;
+    white-space:nowrap;
+    box-shadow:0 4px 16px rgba(0,0,0,0.2);
+    opacity:0;
+    pointer-events:none;
+    transition:opacity 0.2s;
+  " id="wa-tooltip">Une question ? Écris-moi 👋</div>
+    </a>
+
+    <!-- ── EXIT INTENT POPUP ───────────────────────────────── -->
+    <div id="exit-popup" style="
+  position:fixed;
+  inset:0;
+  background:rgba(61,48,40,0.7);
+  z-index:2000;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  backdrop-filter:blur(10px);
+">
+        <div style="
+    background:var(--white);
+    border-radius:32px;
+    max-width:500px;
+    width:100%;
+    overflow:hidden;
+    box-shadow:0 40px 100px rgba(61,48,40,0.35);
+    animation:modalIn 0.4s cubic-bezier(.22,1,.36,1);
+    position:relative;
+  ">
+            <!-- Bouton fermer -->
+            <button onclick="closeExitPopup()"
+                style="position:absolute;top:16px;right:16px;width:32px;height:32px;border:none;background:var(--beige-dark);border-radius:50%;cursor:pointer;font-size:14px;color:var(--text-light);display:flex;align-items:center;justify-content:center;z-index:1;">✕</button>
+
+            <!-- Header coloré -->
+            <div
+                style="background:linear-gradient(135deg,var(--sage-light),var(--rose-light));padding:36px 36px 28px;text-align:center;">
+                <div style="font-size:40px;margin-bottom:12px;">✨</div>
+                <h3 style="font-size:22px;font-weight:700;color:var(--text);margin-bottom:8px;line-height:1.3;">Attends
+                    — avant de partir !</h3>
+                <p style="font-size:14px;color:var(--text-light);font-weight:300;line-height:1.7;">Découvre en 5 minutes
+                    ce qui te freine vraiment.<br>Un questionnaire gratuit, une clarté immédiate.</p>
+            </div>
+
+            <!-- Body -->
+            <div style="padding:28px 36px 36px;">
+                <div
+                    style="background:var(--beige-dark);border-radius:16px;padding:20px;margin-bottom:24px;display:flex;align-items:center;gap:16px;">
+                    <div
+                        style="width:48px;height:48px;background:var(--sage-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">
+                        📋</div>
+                    <div>
+                        <div style="font-size:14px;font-weight:600;color:var(--text);margin-bottom:4px;">Test gratuit "5
+                            minutes pour me connaître"</div>
+                        <div style="font-size:12px;color:var(--text-light);font-weight:300;">Identifie tes blocages ·
+                            Résultat immédiat · 100% gratuit</div>
+                    </div>
+                </div>
+
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                    <input type="email" placeholder="Ton adresse email" id="exit-email"
+                        style="border:1.5px solid rgba(61,48,40,0.15);border-radius:50px;padding:14px 20px;font-family:'Poppins',sans-serif;font-size:14px;background:var(--beige);color:var(--text);outline:none;width:100%;">
+                    <button onclick="submitExitLead()"
+                        style="background:var(--sage-dark);color:white;border:none;border-radius:50px;padding:15px;font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:background 0.2s;width:100%;"
+                        onmouseover="this.style.background='var(--sage)'"
+                        onmouseout="this.style.background='var(--sage-dark)'">
+                        Recevoir mon test gratuit →
+                    </button>
+                    <button onclick="closeExitPopup()"
+                        style="background:none;border:none;font-family:'Poppins',sans-serif;font-size:12px;color:var(--text-light);cursor:pointer;padding:4px;">
+                        Non merci, je préfère rester bloquée.
+                    </button>
+                </div>
+                <p style="font-size:11px;color:var(--text-light);text-align:center;margin-top:10px;">🔒 Aucun spam ·
+                    Désabonnement en 1 clic</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── JAVASCRIPT ──────────────────────────────────────── -->
+    <script src="app.js"></script>
+</body>
+
+</html>
